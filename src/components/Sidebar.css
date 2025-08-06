@@ -1,0 +1,38 @@
+.sidebar {
+    width: 250px;
+    background: #1e1e2f;
+    color: #fff;
+    padding: 30px 20px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    z-index: 100;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #61dafb;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links li {
+    padding: 12px 0;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.nav-links li:hover {
+    color: #61dafb;
+    transform: translateX(6px);
+}
